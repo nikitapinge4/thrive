@@ -1,0 +1,12 @@
+{
+  "name": "Thrive",
+  "description": "A proactive wellness companion for high-achieving women, combining behavioral science and menstrual cycle intelligence for daily personalized guidance.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "AI-powered wellness nudges",
+    "Menstrual cycle performance syncing",
+    "Habit formation dashboard"
+  ]
+}
